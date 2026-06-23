@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="heading">Generate boxes</h1>
+
+    <div class="form">
+        <form onsubmit="generateBox(event)" class="form-css">
+            <label for="boxes" class="title">Number of Boxes</label> 
+            <input type="number"  name="boxes" placeholder="Enter number of boxes" class="boxes"> <br> <br>
+
+            <label for="width" class="title">Width</label> 
+            <input type="number" name="widht" placeholder="Enter number of boxes" class="width"> <br> <br>
+
+            <label for="heigth" class="title">Height</label> 
+            <input type="number" name="height" placeholder="Enter height" class="height"> <br> <br>
+
+            <label for="heigth" class="title">Border Radius</label> 
+            <input type="number" name="height" placeholder="Enter border-radius" class="border_radius"> <br> <br>
+
+            <label for="bgc" class="title">Background color</label> 
+            <input type="text" name="bgc" placeholder="Enter number of boxes" class="bgc"> <br> <br>
+
+            <label for="box-text" class="title">Box Text</label> 
+            <input type="text" name="box-text" placeholder="Enter number of boxes" class="box-text"> <br> <br>
+
+            <label for="text-color" class="title">Text Color</label> 
+            <input type="text" name="text-color" placeholder="Enter number of boxes" class="text-color"> <br> <br>
+
+            <label for="gap" class="title">Gap</label> 
+            <input type="number" name="gap" placeholder="Enter number of boxes" class="gap"> <br> <br>
+
+             <button class="box" type="submit">Generate Box</button>
+        </form>
+
+        <div class="result">
+
+        </div>
+
+       
+    </div>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
